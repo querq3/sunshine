@@ -6,6 +6,15 @@ Sunshine ustawia Windowsa pod granie. Patrzy, jaki masz komputer, mówi, co wart
 
 ![Ekran startowy](screeny/start.png)
 
+## Co nowego
+
+**0.20.0**
+- Raport dla autora może zawierać działające programy oraz błędy Windowsa i sterowników, jeśli się na to zgodzisz.
+- Test przepustowości pamięci nie skacze już między dwoma wynikami na tym samym komputerze.
+- Po restarcie program dokańcza tylko to, co zatwierdziłeś w planie.
+- Nowe porady: Resizable BAR na RTX z serii 30, stary BIOS przy Ryzenach 5000 i więcej programów w autostarcie.
+- Gdy aktualizacja programu się nie uda, przeczytasz po polsku, dlaczego.
+
 ## Dlaczego kolejny optymalizator
 
 Bo większość z nich obiecuje „+200 FPS”, przestawia sto rzeczy naraz i nie mówi, co zrobiła. Potem przestaje działać drukarka albo Sklep i nie wiadomo, czemu.
@@ -16,7 +25,7 @@ Tutaj przy każdej opcji jest napisane, co zmienia, co przez nią tracisz i ską
 
 Otwierasz program, a on sprawdza sprzęt i układa plan. Inny dla laptopa, inny dla stacjonarki. Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”.
 
-Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarcie otwierasz go jeszcze raz, a on mierzy ponownie i pokazuje różnicę. Jeżeli różnicy nie ma, to też Ci powie.
+Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Daj mu na to do czterech minut. Jeżeli różnicy nie ma, to też Ci powie.
 
 ![Plan zmian](screeny/plan.png)
 
@@ -26,7 +35,7 @@ Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarci
 
 ![Lista optymalizacji](screeny/optymalizacja.png)
 
-**Gry.** Znajduje CS2, VALORANT, LoL-a, Fortnite, Minecrafta, Apex, Rainbow Six Siege, Overwatch 2 i Marvel Rivals. Podpowiada ustawienia grafiki, a tam, gdzie się da, sam je wpisuje.
+**Gry.** Znajduje CS2, VALORANT, LoL-a, Fortnite, Minecrafta, Apex, Rainbow Six Siege, Overwatch 2, Marvel Rivals, Rocket League, GTA V (także Enhanced), FiveM i Forzę Horizon 6. Podpowiada ustawienia grafiki, a tam, gdzie się da, sam je wpisuje.
 
 ![Ustawienia gier](screeny/gry.png)
 
@@ -38,9 +47,9 @@ Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarci
 
 ![Prywatność](screeny/prywatnosc.png)
 
-**Czyszczenie.** Śmieci, duże pliki, programy startujące z Windowsem i resztki po tym, co dawno odinstalowałeś.
+**Czyszczenie.** Śmieci, duże pliki i resztki po tym, co dawno odinstalowałeś. Przy programach startujących z Windowsem przeczytasz, co można wyłączyć, a co lepiej zostawić.
 
-**Aktualizacje.** Programy zaktualizujesz z jednego miejsca, a Windows Update odłożysz na później.
+**Aktualizacje.** Po starcie sam sprawdza, które programy mają nowsze wersje. Zaktualizujesz je z jednego miejsca, a Windows Update odłożysz na później.
 
 **Naprawa.** Nie działa Sklep, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok znajdziesz listę mitów z poradników, które robią więcej szkody niż pożytku.
 
@@ -67,7 +76,19 @@ Nie wiem i nikt uczciwy Ci tego nie powie z góry. Na zaśmieconym komputerze mo
 
 ## Czy coś o mnie wysyła?
 
-Sam z siebie nie. Przy starcie pyta GitHuba, czy jest nowsza wersja, i możesz to wyłączyć. Do pierwszego pomiaru klatek pobiera PresentMon, darmowe narzędzie Intela. Jest też przycisk „Wyślij”, którym możesz podesłać mi dane o sprzęcie i błędach, żebym miał co poprawiać. Działa dopiero, gdy go klikniesz i potwierdzisz. Nie ma tam nazwy konta ani komputera, ale nie są to dane w pełni anonimowe. Znikają po 180 dniach.
+Wyniki tylko za Twoją zgodą. Program zapyta o nią raz, po pierwszym pomiarze albo zmianie. Dzięki tym danym widzę, co działa, a co się psuje. Odmowa niczego nie blokuje, a zgodę cofniesz w Ustawieniach.
+
+**Jeśli się zgodzisz, dostanę:**
+
+- podzespoły, włączone opcje, autostart i wykryte gry,
+- wyniki pomiarów, historię zmian i błędy Sunshine,
+- nazwy działających programów oraz błędy Windowsa, sterowników i gier z ostatnich 30 dni. Tę część możesz wyłączyć osobno, a jeśli zgodziłeś się na wysyłanie w starszej wersji, program zapyta o nią oddzielnie.
+
+**Nie dostanę** nazwy konta ani komputera, listy zainstalowanych programów, pełnych opisów błędów z Windowsa ani tytułów okien. Nie są to jednak dane w pełni anonimowe, bo nazwy programów i gier mogą coś o Tobie zdradzić. Znikają po 180 dniach.
+
+Jest też przycisk „Wyślij” z pełniejszym raportem, już z listą zainstalowanych programów. Działa dopiero, gdy go klikniesz i potwierdzisz.
+
+Poza tym program łączy się z internetem, żeby sprawdzić nowszą wersję Sunshine na GitHubie i nowsze wersje programów przez wingeta, narzędzie Microsoftu. Jedno i drugie możesz wyłączyć. Do pierwszego pomiaru klatek pobiera PresentMon, darmowe narzędzie Intela.
 
 ## Coś nie działa?
 
