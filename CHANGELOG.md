@@ -2,6 +2,14 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.23.2
+
+- Czyszczenie nie zaznacza już samo zrzutów po awariach. Bez nich nie da się ustalić, który sterownik zawinił.
+- Przewodnik mówi, gdy na komputerze są programy, które często dokłada instalator czegoś innego: RAV od ReasonLabs i McAfee WebAdvisor.
+- Podpowiada, że punkty przywracania mogą nie działać, gdy Windows zgłasza błędy swoich kopii. Od razu zrobisz próbny.
+- Wspomina o dawnych niebieskich ekranach, po których zostały same raporty.
+- Setki powtórzonych raportów Windowsa nie zasłaniają już awarii gier.
+
 ## 0.23.1
 
 - Program nie wisi już na punkcie przywracania. Czeka na Windowsa najwyżej 30 sekund, pokazuje odliczanie i da się to przerwać. Potem pyta, czy iść dalej bez punktu, czy poczekać dłużej.
