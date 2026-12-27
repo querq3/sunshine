@@ -37,7 +37,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .cichy { color: var(--jasny); font-weight: 550; text-decoration-color: var(--pusty); text-underline-offset: 5px; padding: 14px 6px; }
 
 /* start */
-.hero, .cofanie { background: var(--noc); box-shadow: 0 0 0 100vmax var(--noc); clip-path: inset(0 -100vmax); }
+.hero, .testy { background: var(--noc); box-shadow: 0 0 0 100vmax var(--noc); clip-path: inset(0 -100vmax); }
 .hero { min-height: calc(100svh - 64px); max-height: 1000px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 600px); align-items: center; gap: 56px; padding-block: 24px 40px; }
 .wstep { font-size: 1.1875rem; line-height: 1.55; max-width: 31em; margin-top: 24px; }
 .akcje { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 32px 0 18px; }
@@ -71,6 +71,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .ekran img.znika { opacity: 0; }
 .opisy p + .drobne, .opisy .drobne { margin-top: 20px; }
 
+/* testy */
+.testy { padding-block: 120px; }
+.testy ul { list-style: none; padding: 0; margin: 48px 0 32px; }
+.testy li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: center; border-top: 1px solid var(--kreska); padding: 26px 0; }
+.testy strong { color: var(--jasny); font-weight: 700; font-stretch: 122%; letter-spacing: -.03em; line-height: 1; font-size: clamp(2.25rem, 4.6vw, 3.75rem); white-space: nowrap; }
+.testy .duzy { padding: 36px 0; } .testy .duzy strong { color: var(--roz); margin-left: -.06em; font-size: clamp(4.5rem, 11vw, 9rem); }
+.testy h3 { color: var(--jasny); font-size: 1.1875rem; font-weight: 640; line-height: 1.35; margin-bottom: 6px; }
+.testy .drobne { margin-top: 8px; } .testy a { color: var(--jasny); text-decoration-color: var(--roz); text-underline-offset: 3px; }
+.uwaga { border-top: 1px solid var(--kreska); padding-top: 24px; max-width: 46em; }
+
 /* cofanie */
 .cofanie { padding-block: 130px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: center; }
 .cofanie .guzik { margin: 28px 0 18px; min-width: 196px; }
@@ -87,7 +97,7 @@ code { grid-row: 2; font: 400 .8125rem/1.5 ui-monospace, "Cascadia Mono", Consol
 #wpisy .bylo i:last-child { transform: none; opacity: 1; }
 
 /* pytania */
-.pytania { padding-block: 120px 130px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: start; }
+.pytania { padding-block: 40px 130px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: start; }
 details { border-top: 1px solid var(--kreska); }
 details:last-child { border-bottom: 1px solid var(--kreska); }
 summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px 0; color: var(--jasny); font-weight: 600; font-size: 1.0625rem; }
@@ -128,9 +138,10 @@ footer nav a:last-child { margin-right: -12px; }
 @media (max-width: 820px) {
   .hero { grid-template-columns: 1fr; min-height: 0; max-height: none; gap: 40px; padding-block: 56px 64px; } .haslo { max-width: 640px; } .tarcza { width: min(100%, 560px); }
   .cofanie, .pytania { grid-template-columns: 1fr; gap: 40px; }
-  .program, .cofanie { padding-block: 80px; } .pytania { padding-block: 80px; }
+  .program, .testy, .cofanie { padding-block: 80px; } .pytania { padding-block: 20px 80px; }
 }
 @media (max-width: 640px) {
+  .testy li { grid-template-columns: 1fr; gap: 14px; }
   .szer { width: calc(100% - 40px); }
   .gora nav { display: none; }
   .hero { padding-block: 40px 48px; }

@@ -1,7 +1,7 @@
 // nazwa, opis, dzial, dlugosc promienia (0 najdluzszy, 3 najkrotszy; tylko wyglad); z Katalog.cs
 const OPCJE = [
   ["Nagrywanie w tle wyłączone", "Windows umie cały czas nagrywać ostatnie minuty gry. To zajmuje koder karty i dysk, nawet jeśli nigdy tych nagrań nie oglądasz.", 0, 3],
-  ["Tryb gry włączony", "W czasie gry Windows Update nie instaluje sterowników i nie prosi o restart, a gra dostaje pierwszeństwo.", 0, 2],
+  ["Tryb gry włączony", "W czasie gry Windows Update nie instaluje sterowników i nie prosi o restart, a gra dostaje pierwszeństwo.", 0, 1],
   ["Gry w oknie z pełną szybkością", "Starsze gry DirectX 10 i 11 w oknie lub bez ramki dostają ten sam szybki sposób wyświetlania co pełny ekran.", 0, 2],
   ["Zmienne odświeżanie w grach DirectX 11", "Windows włącza zmienne odświeżanie (VRR) w pełnoekranowych grach DirectX 11, które same go nie znają. Potrzebny jest monitor z G-SYNC, FreeSync albo Adaptive-Sync.", 0, 2],
   ["Kolejką klatek zarządza karta (HAGS)", "Część pracy przy układaniu klatek przechodzi z procesora na kartę graficzną. DLSS Frame Generation bez tego nie ruszy.", 0, 1],
@@ -52,7 +52,7 @@ const OPCJE = [
   ["BIOS nie dorzuca programów", "Producenci płyt potrafią przez BIOS wcisnąć do Windowsa swoje aplikacje, nawet po czystej instalacji.", 6, 3],
   ["Duże foldery otwierają się od razu", "Eksplorator nie zgaduje, czy w środku są zdjęcia, czy muzyka.", 6, 3],
   ["Długie ścieżki plików", "Git i npm przestają się wykładać na głębokich folderach.", 6, 3],
-  ["Integralność pamięci wyłączona", "Windows sprawdza każdy sterownik w osobnej, chronionej przestrzeni. To kosztuje trochę klatek, najwięcej na starszych procesorach.", 7, 2],
+  ["Integralność pamięci wyłączona", "Windows sprawdza każdy sterownik w osobnej, chronionej przestrzeni. To kosztuje trochę klatek, najwięcej na starszych procesorach.", 7, 1],
   ["Indeksowanie plików wyłączone", "Windows nie przegląda dysku, żeby szybciej szukać.", 7, 0],
   ["Wspólny dokładny zegar", "Wraca zachowanie sprzed Windowsa 10 2004: gdy jeden program poprosi o dokładny zegar, dostają go wszystkie.", 7, 1],
   ["Defender pomija foldery gier", "Antywirus Windowsa nie skanuje plików wykrytych gier przy każdym otwarciu. Reszta komputera dalej jest chroniona, a sam Defender działa.", 7, 2]
