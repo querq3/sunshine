@@ -6,7 +6,7 @@
 
 Sunshine ustawia Windowsa pod granie. Patrzy, jaki masz komputer, mówi, co warto w nim zmienić, i robi to, jeśli się zgodzisz. Gdy coś Ci się nie spodoba, klikasz „Cofnij wszystko” i ustawienia wracają do tego, co było.
 
-**[Pobierz najnowszą wersję](https://github.com/querq3/sunshine/releases/latest)** · Windows 10 i 11 · jeden plik, bez instalacji · po polsku · [lista zmian](CHANGELOG.md)
+**[Pobierz najnowszą wersję](https://github.com/querq3/sunshine/releases/latest)** · Windows 10 i 11 · jeden plik, bez instalacji · po polsku · [strona](https://querq3.github.io/sunshine/) · [lista zmian](CHANGELOG.md)
 
 ![Ekran startowy](screeny/start.png)
 

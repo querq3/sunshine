@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunshine: Windows ustawiony pod granie</title>
+<meta name="description" content="Darmowy optymalizator Windowsa 10 i 11 pod gry. Mierzy przed zmianami i po nich, tłumaczy każdą opcję i umie cofnąć ustawienia.">
+<link rel="canonical" href="https://querq3.github.io/sunshine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Sunshine: Windows ustawiony pod granie">
+<meta property="og:description" content="Mierzy przed zmianami i po nich, tłumaczy każdą opcję i umie cofnąć ustawienia.">
+<meta property="og:url" content="https://querq3.github.io/sunshine/">
+<meta property="og:image" content="https://querq3.github.io/sunshine/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101113">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="preload" href="font/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styl.css">
+<script src="opcje.js" defer></script>
+<script src="strona.js" defer></script>
+</head>
+<body>
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+
+<header class="gora">
+  <div class="szer">
+    <a class="logo" href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg>Sunshine</a>
+    <nav aria-label="Główna">
+      <a href="#program">Program</a>
+      <a href="#pomiary">Pomiary</a>
+      <a href="#cofanie">Cofanie</a>
+      <a href="#pytania">Pytania</a>
+    </nav>
+    <a class="git" href="https://github.com/querq3/sunshine">GitHub</a>
+  </div>
+</header>
+
+<main id="tresc">
+<section class="hero szer" id="start">
+  <div class="haslo">
+    <h1>Windows ustawiony pod granie.</h1>
+    <p class="wstep">Sunshine sprawdza Twój komputer, układa plan i mierzy, czy to coś dało. Przy każdej zmianie mówi, co przez nią tracisz.</p>
+    <div class="akcje">
+      <a class="guzik" href="https://github.com/querq3/sunshine/releases/latest/download/Sunshine.exe">Pobierz Sunshine</a>
+      <a class="cichy" href="#program">Zobacz program</a>
+    </div>
+    <p class="drobne"><span data-wersja>Najnowsza wersja</span> · Windows 10 i 11 · jeden plik, za darmo</p>
+  </div>
+  <div class="slonce">
+    <div class="tarcza">
+      <svg id="korona" viewBox="-300 -300 600 600" tabindex="0" role="slider" aria-label="Optymalizacje w Sunshine" aria-valuemin="1" aria-valuemax="56" aria-valuenow="1"></svg>
+      <div class="srodek" aria-hidden="true"><p id="kdzial"></p><p id="knazwa"></p><p id="kdowod"></p></div>
+    </div>
+    <div class="podpis">
+      <button type="button" id="wstecz" aria-label="Poprzednia optymalizacja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <p id="kopis">Każdy promień to jedna z 56 optymalizacji.</p>
+      <button type="button" id="dalej" aria-label="Następna optymalizacja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p class="legenda">Im dłuższy promień, tym lepiej wiadomo, że opcja działa.</p>
+  </div>
+</section>
+
+<section class="program szer" id="program">
+  <div class="naglowek">
+    <h2>Najpierw plan, potem zmiany.</h2>
+    <p>Nic nie dzieje się za Twoimi plecami. Zobacz, co jest w środku.</p>
+  </div>
+  <div class="zakladki" role="tablist" aria-label="Ekrany programu">
+    <button role="tab" id="t0" aria-controls="ekran" aria-selected="true" data-img="plan" data-alt="Plan zmian dobrany do komputera">Plan</button>
+    <button role="tab" id="t1" aria-controls="ekran" aria-selected="false" tabindex="-1" data-img="optymalizacja" data-alt="Lista optymalizacji z opisem i ceną">Optymalizacja</button>
+    <button role="tab" id="t2" aria-controls="ekran" aria-selected="false" tabindex="-1" data-img="gry" data-alt="Wykryte gry i ustawienia grafiki">Gry</button>
+    <button role="tab" id="t3" aria-controls="ekran" aria-selected="false" tabindex="-1" data-img="pomiary" data-alt="Pomiary komputera i klatek w grze">Pomiary</button>
+    <button role="tab" id="t4" aria-controls="ekran" aria-selected="false" tabindex="-1" data-img="prywatnosc" data-alt="Przełączniki prywatności Windowsa">Prywatność</button>
+    <button role="tab" id="t5" aria-controls="ekran" aria-selected="false" tabindex="-1" data-img="naprawa" data-alt="Naprawy Windowsa i mity z poradników">Naprawa</button>
+  </div>
+  <div class="ekran" id="ekran" role="tabpanel" aria-labelledby="t0">
+    <img id="zrzut" src="img/plan.webp" width="1180" height="760" alt="Plan zmian dobrany do komputera">
+    <div class="opisy">
+      <p data-op="0">Laptop dostaje inny plan niż stacjonarka. Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”. Przed zmianami program robi punkt przywracania.</p>
+      <p data-op="1" hidden>56 ustawień Windowsa, sieci i karty graficznej. Przy każdym jest napisane, co zmienia, co przez nie tracisz i skąd wiadomo, że działa.</p>
+      <p data-op="2" hidden>Znajduje między innymi CS2, VALORANT, LoL-a, Fortnite, Minecrafta i Apex. Podpowiada ustawienia grafiki, a tam, gdzie się da, sam je wpisuje.</p>
+      <p data-op="3" hidden>Mierzysz klatki przed planem i po nim. Przy okazji wychodzi, czy ogranicza Cię karta, czy procesor.</p>
+      <p data-op="4" hidden>Mniej danych dla Microsoftu, mniej reklam i podpowiedzi. Przy każdym przełączniku widać, co przestanie działać.</p>
+      <p data-op="5" hidden>Sklep nie działa, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok lista mitów, które szkodzą bardziej, niż pomagają.</p>
+      <p class="drobne">Zrzuty pokazują przykładowe dane.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pomiary" id="pomiary">
+  <div class="szer">
+    <div class="naglowek">
+      <h2>Zmierzyłem 9 opcji. Klatki dała jedna.</h2>
+      <p>I to na jednym laptopie. U Ciebie może wyjść więcej, mniej albo nic, dlatego pomiar jest w programie. Robi pięć prób, a gdy różnica mieści się w przypadku, mówi, że jej nie ma.</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Co sprawdziłem</th><th scope="col">Przed</th><th scope="col">Po</th><th scope="col">Wynik</th></tr></thead>
+      <tbody>
+        <tr class="tak"><th scope="row">Karta i sieciówka z dala od rdzenia 0 <small>średnia liczba klatek</small></th><td data-l="Przed">261,5 FPS</td><td data-l="Po">279 FPS</td><td data-l="Wynik">+6,7%</td></tr>
+        <tr><th scope="row">Pakiety od razu do gry <small>najgorszy 1% pingu do routera</small></th><td data-l="Przed">1,94 ms</td><td data-l="Po">1,37 ms</td><td data-l="Wynik">−0,57 ms, klatki bez zmian</td></tr>
+        <tr><th scope="row">Cztery drobiazgi razem <small>mysz na własnym rdzeniu, dodatki sieci, licznik danych, nagrywanie zdarzeń</small></th><td data-l="Przed">279 FPS</td><td data-l="Po">281,2 FPS</td><td data-l="Wynik">w granicach szumu</td></tr>
+        <tr><th scope="row">Telemetria, diagnostyka, indeksowanie <small>praca w tle podczas gry</small></th><td data-l="W tle" colspan="2">ok. 1% procesora</td><td data-l="Wynik">klatki bez zmian</td></tr>
+      </tbody>
+    </table>
+    <p class="drobne">Pozostałe 47 opcji to zalecenia producentów, pomiary innych, wygoda i prywatność. Program mówi, która jest która.</p>
+  </div>
+</section>
+
+<section class="cofanie szer" id="cofanie">
+  <div class="naglowek">
+    <h2>Rozmyśliłeś się? Cofnij wszystko.</h2>
+    <p>Zanim Sunshine coś zmieni, zapisuje w Dzienniku, jak było. Potem jednym przyciskiem przywraca ustawienia i sprawdza, czy naprawdę wróciły. Wypróbuj.</p>
+    <button type="button" class="guzik drugi" id="cofnij">Cofnij wszystko</button>
+    <p class="drobne">Nie wrócą usunięte pliki, odinstalowane programy, wpisy odłączonych urządzeń ani wykonane naprawy.</p>
+  </div>
+  <div class="dziennik">
+    <p class="stan" id="stan" role="status">5 zmian w Dzienniku</p>
+    <ul id="wpisy">
+      <li><b>Menu bez czekania</b><code>MenuShowDelay</code><span><i>0</i><i>400</i></span></li>
+      <li><b>Rozmowa nie ścisza gry</b><code>UserDuckingPreference</code><span><i>3</i><i>1</i></span></li>
+      <li><b>Pięć razy Shift nie wyrzuci z gry</b><code>StickyKeys\Flags</code><span><i>506</i><i>510</i></span></li>
+      <li><b>Start nie szuka w Bingu</b><code>DisableSearchBoxSuggestions</code><span><i>1</i><i>brak</i></span></li>
+      <li><b>Aktualizacje nie wysyłają się innym</b><code>DODownloadMode</code><span><i>0</i><i>brak</i></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pytania szer" id="pytania">
+  <div class="naglowek">
+    <h2>Zanim klikniesz „Pobierz”</h2>
+    <p>Nie rusza czułości myszy, bindów, limitów mocy procesora, sterownika, którego używasz, ani anticheatów.</p>
+  </div>
+  <div class="lista">
+    <details open><summary>Czy to wirus?</summary><p>Nie, ale pytanie jest rozsądne: program prosi o uprawnienia administratora, zmienia rejestr, a jego kod jest zamknięty. Każde wydanie sprawdza Microsoft Defender na komputerze GitHuba, a <a href="https://github.com/querq3/sunshine/actions/workflows/skan.yml">wyniki są publiczne</a>. To jeden antywirus, więc nie jest to gwarancja. Plik możesz też wrzucić na <a href="https://www.virustotal.com/gui/home/upload">VirusTotal</a>.</p></details>
+    <details><summary>Dlaczego Windows ostrzega przed uruchomieniem?</summary><p>Bo program nie ma płatnego certyfikatu, a nowych plików Windows nie zna. Jeśli pobrałeś go stąd albo z GitHuba, kliknij „Więcej informacji”, a potem „Uruchom mimo to”. Gdy ostrzega antywirus, nie wyłączaj go, tylko <a href="https://github.com/querq3/sunshine/issues/new?template=antywirus.yml">daj mi znać</a>.</p></details>
+    <details><summary>A jeśli Windows nie wstanie?</summary><p>W Dzienniku jest „Ratunek”: plik i instrukcja, jak cofnąć zmiany spoza Windowsa. Zrób jej zdjęcie telefonem, zanim będzie potrzebna.</p></details>
+    <details><summary>Czy coś o mnie wysyła?</summary><p>Wyniki tylko za Twoją zgodą, o którą zapyta raz. Bez nazwy konta i komputera. Zgodę cofniesz w Ustawieniach, a dane znikają po 180 dniach. <a href="https://github.com/querq3/sunshine#czy-coś-o-mnie-wysyła">Pełna lista</a> jest na GitHubie.</p></details>
+    <details><summary>Jest naprawdę za darmo?</summary><p>Tak, bez reklam i wersji premium. Kod jest zamknięty, więc nie jest to open source. Szczegóły są w <a href="https://github.com/querq3/sunshine/blob/main/LICENSE.md">licencji</a>.</p></details>
+  </div>
+</section>
+</main>
+
+<section class="swit" id="pobierz">
+  <div class="szer">
+    <h2>Sprawdź u siebie.</h2>
+    <p>Zmierz, włącz plan, zmierz jeszcze raz.</p>
+    <a class="guzik" href="https://github.com/querq3/sunshine/releases/latest/download/Sunshine.exe">Pobierz Sunshine</a>
+    <p class="drobne"><span data-wersja>Najnowsza wersja</span> · Windows 10 i 11</p>
+  </div>
+  <svg class="wschod" viewBox="-300 -300 600 300" aria-hidden="true"></svg>
+  <footer class="szer">
+    <span>by shy</span>
+    <nav aria-label="Stopka">
+      <a href="https://github.com/querq3/sunshine">GitHub</a>
+      <a href="https://github.com/querq3/sunshine/blob/main/CHANGELOG.md">Lista zmian</a>
+      <a href="https://github.com/querq3/sunshine/issues/new/choose">Zgłoś problem</a>
+      <a href="https://discord.com/users/478183078356058125">Discord</a>
+      <a href="https://github.com/querq3/sunshine/blob/main/LICENSE.md">Licencja</a>
+    </nav>
+  </footer>
+</section>
+</body>
+</html>
