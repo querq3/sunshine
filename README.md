@@ -46,11 +46,11 @@ Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarci
 
 **Aktualizacje.** Po starcie sam sprawdza, które programy mają nowsze wersje. Zaktualizujesz je z jednego miejsca, a Windows Update odłożysz na później.
 
-**Naprawa.** Nie działa Sklep, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok znajdziesz listę mitów z poradników, które robią więcej szkody niż pożytku.
+**Naprawa.** Nie działa Sklep, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok znajdziesz listę mitów z poradników (youtube, discord), które robią więcej szkody niż pożytku.
 
 ![Naprawa](screeny/naprawa.png)
 
-**Sprzęt.** Poradnik po BIOS-ie, XMP i undervoltingu napisany normalnym językiem, do tego test stabilności po podkręcaniu. W samym BIOS-ie program niczego nie zmienia, to robisz Ty.
+**Sprzęt.** Poradnik po BIOS-ie, XMP i undervoltingu, do tego test stabilności po podkręcaniu. W samym BIOS-ie program niczego nie zmienia, to robisz Ty.
 
 ![Testy sprzętu](screeny/testy.png)
 
@@ -100,7 +100,7 @@ Poza tym program łączy się z internetem, żeby sprawdzić nowszą wersję Sun
 
 Napisz do mnie na [Discordzie](https://discord.com/users/478183078356058125) albo [załóż zgłoszenie](https://github.com/querq3/sunshine/issues/new/choose). Najbardziej pomoże wersja programu, model komputera i to, co kliknąłeś tuż przed problemem.
 
-Zrzuty ekranu są zrobione na danych przykładowych, u Ciebie liczby będą inne.
+Zrzuty ekranu są zrobione na danych z aplikacji testowej.
 
 ## Licencja
 
