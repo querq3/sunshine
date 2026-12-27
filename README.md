@@ -1,19 +1,14 @@
 # Sunshine
 
+[![Wersja](https://img.shields.io/github/v/release/querq3/sunshine?label=wersja&color=ff6b81)](https://github.com/querq3/sunshine/releases/latest)
+[![Pobrania](https://img.shields.io/github/downloads/querq3/sunshine/total?label=pobrania&color=ff6b81)](https://github.com/querq3/sunshine/releases)
+[![Skan Defenderem](https://github.com/querq3/sunshine/actions/workflows/skan.yml/badge.svg)](https://github.com/querq3/sunshine/actions/workflows/skan.yml)
+
 Sunshine ustawia Windowsa pod granie. Patrzy, jaki masz komputer, mówi, co warto w nim zmienić, i robi to, jeśli się zgodzisz. Gdy coś Ci się nie spodoba, klikasz „Cofnij wszystko” i ustawienia wracają do tego, co było.
 
-**[Pobierz najnowszą wersję](https://github.com/querq3/sunshine/releases/latest)** · Windows 10 i 11 · jeden plik, bez instalacji · po polsku
+**[Pobierz najnowszą wersję](https://github.com/querq3/sunshine/releases/latest)** · Windows 10 i 11 · jeden plik, bez instalacji · po polsku · [lista zmian](CHANGELOG.md)
 
 ![Ekran startowy](screeny/start.png)
-
-## Co nowego
-
-**0.20.0**
-- Raport dla autora może zawierać działające programy oraz błędy Windowsa i sterowników, jeśli się na to zgodzisz.
-- Test przepustowości pamięci nie skacze już między dwoma wynikami na tym samym komputerze.
-- Po restarcie program dokańcza tylko to, co zatwierdziłeś w planie.
-- Nowe porady: Resizable BAR na RTX z serii 30, stary BIOS przy Ryzenach 5000 i więcej programów w autostarcie.
-- Gdy aktualizacja programu się nie uda, przeczytasz po polsku, dlaczego.
 
 ## Dlaczego kolejny optymalizator
 
@@ -25,13 +20,13 @@ Tutaj przy każdej opcji jest napisane, co zmienia, co przez nią tracisz i ską
 
 Otwierasz program, a on sprawdza sprzęt i układa plan. Inny dla laptopa, inny dla stacjonarki. Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”.
 
-Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Daj mu na to do czterech minut. Jeżeli różnicy nie ma, to też Ci powie.
+Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Każdy pomiar trwa około półtorej minuty. Jeżeli różnicy nie ma, to też Ci powie.
 
 ![Plan zmian](screeny/plan.png)
 
 ## Co potrafi
 
-**Optymalizacja.** 52 ustawienia Windowsa, sieci i karty graficznej. Możesz wziąć gotowy zestaw albo klikać po jednym.
+**Optymalizacja.** 56 ustawień Windowsa, sieci i karty graficznej. Możesz wziąć gotowy plan albo klikać po jednym.
 
 ![Lista optymalizacji](screeny/optymalizacja.png)
 
@@ -47,7 +42,7 @@ Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarci
 
 ![Prywatność](screeny/prywatnosc.png)
 
-**Czyszczenie.** Śmieci, duże pliki i resztki po tym, co dawno odinstalowałeś. Przy programach startujących z Windowsem przeczytasz, co można wyłączyć, a co lepiej zostawić.
+**Czyszczenie.** Śmieci, duże pliki, stare sterowniki i resztki po tym, co dawno odinstalowałeś. Przy programach startujących z Windowsem przeczytasz, co można wyłączyć, a co lepiej zostawić.
 
 **Aktualizacje.** Po starcie sam sprawdza, które programy mają nowsze wersje. Zaktualizujesz je z jednego miejsca, a Windows Update odłożysz na później.
 
@@ -61,7 +56,7 @@ Sunshine robi pomiar i punkt przywracania, a potem wprowadza zmiany. Po restarci
 
 ## Czego nie rusza
 
-Czułości myszy, bindów, limitów mocy procesora ani wersji sterownika. Nie wyłącza Defendera i nie grzebie w anticheatach.
+Czułości myszy, bindów, limitów mocy procesora ani sterownika, którego używasz. Nie grzebie w anticheatach. Defendera nie wyłącza, a foldery gier dopisze do jego wyjątków tylko wtedy, gdy sam to włączysz.
 
 ## Ile klatek zyskam?
 
@@ -69,10 +64,21 @@ Nie wiem i nikt uczciwy Ci tego nie powie z góry. Na zaśmieconym komputerze mo
 
 ## Zanim zaczniesz
 
-- **Windows może wyskoczyć z ostrzeżeniem.** Program nie ma płatnego podpisu cyfrowego. Pobieraj go tylko stąd. Jeśli antywirus coś zgłosi, nie wyłączaj go na ślepo, tylko daj mi znać.
+- **Windows może wyskoczyć z ostrzeżeniem.** Program nie ma płatnego certyfikatu. Pobieraj go tylko stąd i przeczytaj część [„Czy to wirus?”](#czy-to-wirus).
 - **Poprosi o uprawnienia administratora.** Bez nich nie da się zmienić ustawień systemu.
 - **Nie wszystko da się cofnąć.** Nie wrócą usunięte na stałe pliki, odinstalowane programy ani wykonane naprawy.
-- **To wciąż młody program.** Nie był sprawdzony na każdym sprzęcie, więc przed większymi zmianami sam robi punkt przywracania. Nie usuwaj go od razu.
+- **To wciąż młody program.** Nie był sprawdzony na każdym sprzęcie, więc przed większymi zmianami sam robi punkt przywracania. Nie usuwaj go od razu. W Dzienniku jest też instrukcja na wypadek, gdyby Windows nie wstał. Zrób jej zdjęcie telefonem.
+
+## Czy to wirus?
+
+Nie, ale pytanie jest rozsądne. Sunshine prosi o uprawnienia administratora, zmienia rejestr i usługi, a jego kod jest zamknięty i zaciemniony. Takie programy antywirusy czasem oznaczają na wyrost.
+
+- **Skan.** Każde wydanie sprawdza Microsoft Defender na komputerze GitHuba, a nie na moim. Potem skan powtarza się co tydzień. Wyniki widać w zakładce [Actions](https://github.com/querq3/sunshine/actions/workflows/skan.yml). To jeden antywirus, więc nie jest to gwarancja.
+- **Drugie zdanie.** Możesz wrzucić plik na [VirusTotal](https://www.virustotal.com/gui/home/upload), gdzie sprawdzi go kilkadziesiąt antywirusów.
+- **Ten sam plik.** Przy każdym wydaniu GitHub pokazuje sumę SHA-256. W PowerShellu porównasz ją poleceniem `Get-FileHash .\Sunshine.exe`.
+- **Aktualizacje.** Od wersji 0.20.2 program przyjmuje tylko nowe wersje podpisane moim kluczem.
+
+Jeśli antywirus coś zgłosi, nie wyłączaj go. [Daj mi znać](https://github.com/querq3/sunshine/issues/new?template=antywirus.yml), co dokładnie napisał.
 
 ## Czy coś o mnie wysyła?
 
@@ -92,8 +98,12 @@ Poza tym program łączy się z internetem, żeby sprawdzić nowszą wersję Sun
 
 ## Coś nie działa?
 
-Napisz do mnie na [Discordzie](https://discord.com/users/478183078356058125) albo załóż zgłoszenie w zakładce [Issues](https://github.com/querq3/sunshine/issues). Najbardziej pomoże wersja programu, model komputera i to, co kliknąłeś tuż przed problemem.
+Napisz do mnie na [Discordzie](https://discord.com/users/478183078356058125) albo [załóż zgłoszenie](https://github.com/querq3/sunshine/issues/new/choose). Najbardziej pomoże wersja programu, model komputera i to, co kliknąłeś tuż przed problemem.
 
 Zrzuty ekranu są zrobione na danych przykładowych, u Ciebie liczby będą inne.
+
+## Licencja
+
+Program jest darmowy, ale nie jest open source. Możesz go pobrać i używać, nie możesz go przerabiać, sprzedawać ani rozdawać jako swojego. Całość jest w pliku [LICENSE](LICENSE.md).
 
 **shy**

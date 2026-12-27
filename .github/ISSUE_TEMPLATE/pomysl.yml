@@ -1,0 +1,14 @@
+name: Pomysł
+description: Nowa gra, optymalizacja albo coś, co ułatwi używanie programu.
+labels: [pomysł]
+body:
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: Co dodać?
+    validations: { required: true }
+  - type: textarea
+    id: dowod
+    attributes:
+      label: Skąd wiadomo, że to działa?
+      description: Dotyczy optymalizacji. Najlepszy jest pomiar albo opis producenta. Bez tego raczej jej nie dodam.

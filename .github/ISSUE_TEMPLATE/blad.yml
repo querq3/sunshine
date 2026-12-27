@@ -1,0 +1,41 @@
+name: Coś nie działa
+description: Program się wywala, coś się zepsuło albo zmiana nie chce się cofnąć.
+labels: [błąd]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Coś zepsuło się po zmianie?** Najpierw wejdź w Dziennik i kliknij „Cofnij wszystko”, a potem zrestartuj komputer.
+
+        To zgłoszenie jest publiczne. Nie wklejaj haseł, kluczy ani danych, których nie chcesz pokazać. Cały raport lepiej wyślij przyciskiem „Wyślij” w programie.
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja Sunshine
+      description: Jest w lewym dolnym rogu okna.
+      placeholder: 0.21.0
+    validations: { required: true }
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało?
+      description: Napisz, co kliknąłeś tuż przed problemem i co się pojawiło. Możesz wkleić zrzut ekranu.
+    validations: { required: true }
+  - type: dropdown
+    id: cofanie
+    attributes:
+      label: Czy „Cofnij wszystko” pomogło?
+      options: [Nie próbowałem, "Tak", "Nie", Nie dotyczy]
+    validations: { required: true }
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations: { required: true }
+  - type: input
+    id: sprzet
+    attributes:
+      label: Komputer
+      description: Model laptopa albo procesor i karta graficzna.
+      placeholder: Ryzen 5 5600, RTX 3060

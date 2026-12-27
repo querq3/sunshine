@@ -1,0 +1,33 @@
+name: Antywirus się czepia
+description: Antywirus zablokował Sunshine albo wrzucił go do kwarantanny.
+labels: [antywirus]
+body:
+  - type: markdown
+    attributes:
+      value: Nie wyłączaj antywirusa. To, co tu wpiszesz, pomoże mi zgłosić fałszywy alarm producentowi.
+  - type: input
+    id: antywirus
+    attributes:
+      label: Jaki antywirus?
+      placeholder: Microsoft Defender
+    validations: { required: true }
+  - type: input
+    id: nazwa
+    attributes:
+      label: Co dokładnie zgłosił?
+      description: Nazwa zagrożenia, znajdziesz ją w historii antywirusa.
+      placeholder: Trojan:Win32/Wacatac.B!ml
+    validations: { required: true }
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja Sunshine
+      placeholder: 0.21.0
+    validations: { required: true }
+  - type: checkboxes
+    id: skad
+    attributes:
+      label: Skąd masz plik?
+      options:
+        - label: Pobrałem go z wydań w tym repozytorium.
+          required: true

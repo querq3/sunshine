@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Szybkie pytanie
+    url: https://discord.com/users/478183078356058125
+    about: Napisz do mnie na Discordzie.
+  - name: Luka w zabezpieczeniach
+    url: https://github.com/querq3/sunshine/security/advisories/new
+    about: Zgłoś ją prywatnie, nie w publicznym zgłoszeniu.
