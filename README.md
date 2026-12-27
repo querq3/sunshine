@@ -18,7 +18,11 @@ Tutaj przy każdej opcji jest napisane, co zmienia, co przez nią tracisz i ską
 
 ## Jak to wygląda w praktyce
 
-Otwierasz program, a on sprawdza sprzęt i układa plan. Inny dla laptopa, inny dla stacjonarki. Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”.
+Otwierasz program, a on sprawdza sprzęt i układa plan. Inny dla laptopa, inny dla stacjonarki. Przy okazji szuka rzeczy, o których możesz nie wiedzieć: komputera bez restartu od dwóch tygodni, programów, które się wywalają, albo pingu, który skacze już w domu.
+
+![Przewodnik](screeny/przewodnik.png)
+
+Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”.
 
 Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Każdy pomiar trwa około półtorej minuty. Jeżeli różnicy nie ma, to też Ci powie.
 
@@ -26,7 +30,7 @@ Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarci
 
 ## Co potrafi
 
-**Optymalizacja.** 56 ustawień Windowsa, sieci i karty graficznej. Możesz wziąć gotowy plan albo klikać po jednym.
+**Optymalizacja.** 34 ustawienia Windowsa, sieci i karty graficznej, które mogą wpłynąć na gry. Możesz wziąć gotowy plan albo klikać po jednym.
 
 ![Lista optymalizacji](screeny/optymalizacja.png)
 
@@ -34,21 +38,21 @@ Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarci
 
 ![Ustawienia gier](screeny/gry.png)
 
-**Pomiary.** Zmierzysz klatki w grze przed zmianami i po nich, a przy okazji sprawdzisz, czy ogranicza Cię karta, czy procesor.
+**Pomiary.** Zmierzysz klatki w grze przed zmianami i po nich, a przy okazji sprawdzisz, czy ogranicza Cię karta, czy procesor. Jest też test łącza i porównanie serwerów DNS.
 
 ![Pomiary](screeny/pomiary.png)
 
-**Prywatność.** Mniej danych wysyłanych do Microsoftu, mniej reklam i podpowiedzi. Przy każdym przełączniku jest napisane, co przestanie działać.
+**Wygoda i prywatność.** Pełne menu pod prawym przyciskiem, pasek zadań od lewej, mniej danych wysyłanych do Microsoftu, mniej reklam i podpowiedzi. FPS od tego nie przybędzie i program mówi to wprost.
 
-![Prywatność](screeny/prywatnosc.png)
+![Wygląd i wygoda](screeny/wygoda.png)
 
-**Czyszczenie.** Śmieci, duże pliki, stare sterowniki i resztki po tym, co dawno odinstalowałeś. Przy programach startujących z Windowsem przeczytasz, co można wyłączyć, a co lepiej zostawić.
+**Czyszczenie.** Śmieci, duże pliki i foldery, stare sterowniki i resztki po tym, co dawno odinstalowałeś. Przy programach startujących z Windowsem przeczytasz, co można wyłączyć, co uruchomić minutę później, a co lepiej zostawić.
 
 **Aktualizacje.** Po starcie sam sprawdza, które programy mają nowsze wersje. Zaktualizujesz je z jednego miejsca, a Windows Update odłożysz na później.
 
-**Naprawa.** Nie działa Sklep, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok znajdziesz listę mitów z poradników (youtube, discord), które robią więcej szkody niż pożytku.
+**Narzędzia.** Nie działa Sklep, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok znajdziesz listę mitów z poradników (youtube, discord), które robią więcej szkody niż pożytku. Po niebieskim ekranie sprawdzisz, co znaczył kod i który sterownik mógł zawinić, a przed formatem zapiszesz listę programów, żeby potem zainstalować je z jednego pliku. A gdy nie wiesz, gdzie coś jest, naciśnij Ctrl+F i wpisz.
 
-![Naprawa](screeny/naprawa.png)
+![Narzędzia](screeny/narzedzia.png)
 
 **Sprzęt.** Poradnik po BIOS-ie, XMP i undervoltingu, do tego test stabilności po podkręcaniu. W samym BIOS-ie program niczego nie zmienia, to robisz Ty.
 
@@ -94,7 +98,7 @@ Wyniki tylko za Twoją zgodą. Program zapyta o nią raz, po pierwszym pomiarze 
 
 Jest też przycisk „Wyślij” z pełniejszym raportem, już z listą zainstalowanych programów. Działa dopiero, gdy go klikniesz i potwierdzisz.
 
-Poza tym program łączy się z internetem, żeby sprawdzić nowszą wersję Sunshine na GitHubie i nowsze wersje programów przez wingeta, narzędzie Microsoftu. Jedno i drugie możesz wyłączyć. Do pierwszego pomiaru klatek pobiera PresentMon, darmowe narzędzie Intela.
+Poza tym program łączy się z internetem, żeby sprawdzić nowszą wersję Sunshine na GitHubie i nowsze wersje programów przez wingeta, narzędzie Microsoftu. Jedno i drugie możesz wyłączyć. Żeby zmierzyć łącze, wysyła kilka pingów i zapytań DNS do Cloudflare, Google i Quad9. Do pierwszego pomiaru klatek pobiera PresentMon, darmowe narzędzie Intela.
 
 ## Coś nie działa?
 

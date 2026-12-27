@@ -2,6 +2,22 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.23.0
+
+- **Przewodnik sam bada komputer.** Sprawdza, od kiedy nie był restartowany, co startuje z Windowsem, czy ping skacze już w domu, jak szybko odpowiada DNS, co się ostatnio wywalało i kto używał mikrofonu. Na końcu pokazuje tylko to, co warto poprawić. Wyniki zostają u Ciebie.
+- **Wyszukiwarka całego programu.** Naciśnij Ctrl+F i wpisz, czego szukasz. Znajdzie opcję, narzędzie, naprawę albo stronę i od razu tam przeniesie.
+- **Wygląd i wygoda.** Pełne menu pod prawym przyciskiem, pasek zadań od lewej, Eksplorator otwarty na „Ten komputer”, Alt+Tab bez kart przeglądarki i kilka innych. FPS od tego nie przybędzie, dlatego jest to osobno.
+- **Serwer DNS.** W Pomiarach porównasz swój z Cloudflare, Google i Quad9. Program zmieni go tylko, gdy klikniesz, a jeśli strony przestaną się otwierać, sam wróci do poprzedniego.
+- **Autostart z opóźnieniem.** Program, którego nie chcesz wyłączać, może ruszyć minutę po zalogowaniu.
+- **Skąd ten niebieski ekran.** Program tłumaczy kod błędu na zwykły język i pokazuje sterownik, na który wskazał Windows. Gdy to tylko poszlaka, mówi to wprost.
+- **Lista programów przed formatem.** Zapisujesz jeden plik, a po świeżym Windowsie wczytujesz go i instalujesz zaznaczone programy. Są w nim nazwy programów i włączone opcje Sunshine, bez haseł i kluczy.
+- **Największe foldery.** Widzisz, co zajmuje dysk, i wchodzisz coraz głębiej.
+- **Kamera i mikrofon.** Możesz je zablokować aplikacjom ze Sklepu. Zwykłych programów, takich jak Discord, to nie dotyczy.
+- „Naprawa” nazywa się teraz „Narzędzia” i ma wszystko na jednej liście. W Optymalizacji zostały tylko rzeczy, które mogą wpłynąć na gry.
+- „NVIDIA: pełny zegar w grach” nie wchodzi już do planu ani do całego profilu NVIDII. W niezależnym teście nic nie dał, więc włączysz go tylko ręcznie.
+- Przy integralności pamięci, HAGS i sieciówce są nowsze wyniki testów i informacja, że Windows zaczął sam włączać integralność pamięci.
+- Gdy część dziennika cofania się uszkodzi, program odzyskuje ją z kopii. Jeśli czegoś brakuje, mówi o tym, zamiast twierdzić, że wróciło wszystko.
+
 ## 0.22.1
 
 - Test stabilności nie udaje, że sprawdził rdzeń, do którego Windows go nie dopuścił. Zamiast wyniku dostajesz wtedy wyjaśnienie.

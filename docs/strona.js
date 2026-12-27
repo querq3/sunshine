@@ -1,6 +1,6 @@
 'use strict';
 const $ = s => document.querySelector(s), NS = 'http://www.w3.org/2000/svg';
-const DZIALY = ['Gra i obraz', 'Opóźnienia', 'Sieć', 'Zasilanie', 'Karta graficzna', 'Porządki', 'Windows', 'Na własne ryzyko'];
+const DZIALY = ['Gra i obraz', 'Opóźnienia', 'Sieć', 'Zasilanie', 'Karta graficzna', 'Prywatność i porządki', 'Wygląd i wygoda', 'Na własne ryzyko'];
 const DL = [1, .78, .58, .3];
 
 // ---------- korona: jeden promien = jedna optymalizacja, przerwy miedzy dzialami ----------
