@@ -2,6 +2,14 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.23.1
+
+- Program nie wisi już na punkcie przywracania. Czeka na Windowsa najwyżej 30 sekund, pokazuje odliczanie i da się to przerwać. Potem pyta, czy iść dalej bez punktu, czy poczekać dłużej.
+- Punkt przywracania można wyłączyć w planie albo w Ustawieniach. Zmiany dalej cofniesz z dziennika.
+- Nieudany punkt przywracania jest teraz w dzienniku, razem z powodem.
+- Program ostrzega, gdy internet idzie przez wolną przejściówkę USB, a karta sieciowa w komputerze jest wyłączona. Mówi też, gdy kabel działa tylko z prędkością 100 Mb/s.
+- Zawieszenia karty graficznej liczy z plików Windowsa z prawdziwą datą, bo dziennik potrafi powtarzać stare raporty setki razy.
+
 ## 0.23.0
 
 - **Przewodnik sam bada komputer.** Sprawdza, od kiedy nie był restartowany, co startuje z Windowsem, czy ping skacze już w domu, jak szybko odpowiada DNS, co się ostatnio wywalało i kto używał mikrofonu. Na końcu pokazuje tylko to, co warto poprawić. Wyniki zostają u Ciebie.

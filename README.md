@@ -71,7 +71,7 @@ Nie wiem i nikt uczciwy Ci tego nie powie z góry. Na zaśmieconym komputerze mo
 - **Windows może wyskoczyć z ostrzeżeniem.** Program nie ma płatnego certyfikatu. Pobieraj go tylko stąd i przeczytaj część [„Czy to wirus?”](#czy-to-wirus).
 - **Poprosi o uprawnienia administratora.** Bez nich nie da się zmienić ustawień systemu.
 - **Nie wszystko da się cofnąć.** Nie wrócą usunięte na stałe pliki, odinstalowane programy ani wykonane naprawy.
-- **To wciąż młody program.** Nie był sprawdzony na każdym sprzęcie, więc przed większymi zmianami sam robi punkt przywracania. Nie usuwaj go od razu. W Dzienniku jest też instrukcja na wypadek, gdyby Windows nie wstał. Zrób jej zdjęcie telefonem.
+- **To wciąż młody program.** Nie był sprawdzony na każdym sprzęcie, więc przed większymi zmianami sam robi punkt przywracania. Nie usuwaj go od razu. Gdy Windows zacina się na jego robieniu, wyłączysz to w Ustawieniach. W Dzienniku jest też instrukcja na wypadek, gdyby Windows nie wstał. Zrób jej zdjęcie telefonem.
 
 ## Czy to wirus?
 
