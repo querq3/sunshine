@@ -2,6 +2,14 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.22.1
+
+- Test stabilności nie udaje, że sprawdził rdzeń, do którego Windows go nie dopuścił. Zamiast wyniku dostajesz wtedy wyjaśnienie.
+- Test pamięci zostawia Windowsowi więcej miejsca. Gdy wolna jest mniej niż ćwierć RAM-u, mówi, żeby najpierw zamknąć programy.
+- W danych dla autora komunikaty o błędach nie zawierają już ścieżek do Twoich plików, a nazwa konta znika także wtedy, gdy długi komunikat jest przycięty.
+- Naprawa internetu mówi, gdy Windows mógł pominąć część ustawień.
+- Tryb gry i integralność pamięci mają teraz wyniki testów ze źródłem.
+
 ## 0.22.0
 
 - W Czyszczeniu jest nowa zakładka „Sterowniki”. Usuwa stare wersje, obok których działa już nowsza, i wpisy po sprzęcie, którego dawno nie podłączałeś. Przed usunięciem sterownika robi kopię.
