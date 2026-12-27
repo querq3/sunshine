@@ -2,7 +2,7 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
-## 0.22.0 (wkrótce)
+## 0.22.0
 
 - W Czyszczeniu jest nowa zakładka „Sterowniki”. Usuwa stare wersje, obok których działa już nowsza, i wpisy po sprzęcie, którego dawno nie podłączałeś. Przed usunięciem sterownika robi kopię.
 - Cały profil NVIDII włączysz jednym kliknięciem: miejsce na shadery, spokojniejsza karta po alt-tab, szybsze filtrowanie tekstur. Limit klatek pod G-SYNC włączasz osobno.
