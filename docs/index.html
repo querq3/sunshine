@@ -28,7 +28,6 @@
     <a class="logo" href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg>Sunshine</a>
     <nav aria-label="Główna">
       <a href="#program">Program</a>
-      <a href="#pomiary">Pomiary</a>
       <a href="#cofanie">Cofanie</a>
       <a href="#pytania">Pytania</a>
     </nav>
@@ -50,14 +49,13 @@
   <div class="slonce">
     <div class="tarcza">
       <svg id="korona" viewBox="-300 -300 600 600" tabindex="0" role="slider" aria-label="Optymalizacje w Sunshine" aria-valuemin="1" aria-valuemax="56" aria-valuenow="1"></svg>
-      <div class="srodek" aria-hidden="true"><p id="kdzial"></p><p id="knazwa"></p><p id="kdowod"></p></div>
+      <div class="srodek" aria-hidden="true"><p id="kdzial"></p><p id="knazwa"></p></div>
     </div>
     <div class="podpis">
       <button type="button" id="wstecz" aria-label="Poprzednia optymalizacja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
       <p id="kopis">Każdy promień to jedna z 56 optymalizacji.</p>
       <button type="button" id="dalej" aria-label="Następna optymalizacja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-    <p class="legenda">Im dłuższy promień, tym lepiej wiadomo, że opcja działa.</p>
   </div>
 </section>
 
@@ -78,32 +76,13 @@
     <img id="zrzut" src="img/plan.webp" width="1180" height="760" alt="Plan zmian dobrany do komputera">
     <div class="opisy">
       <p data-op="0">Laptop dostaje inny plan niż stacjonarka. Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”. Przed zmianami program robi punkt przywracania.</p>
-      <p data-op="1" hidden>56 ustawień Windowsa, sieci i karty graficznej. Przy każdym jest napisane, co zmienia, co przez nie tracisz i skąd wiadomo, że działa.</p>
+      <p data-op="1" hidden>56 ustawień Windowsa, sieci i karty graficznej. Przy każdym jest napisane, co zmienia i co przez nie tracisz.</p>
       <p data-op="2" hidden>Znajduje między innymi CS2, VALORANT, LoL-a, Fortnite, Minecrafta i Apex. Podpowiada ustawienia grafiki, a tam, gdzie się da, sam je wpisuje.</p>
       <p data-op="3" hidden>Mierzysz klatki przed planem i po nim. Przy okazji wychodzi, czy ogranicza Cię karta, czy procesor.</p>
       <p data-op="4" hidden>Mniej danych dla Microsoftu, mniej reklam i podpowiedzi. Przy każdym przełączniku widać, co przestanie działać.</p>
       <p data-op="5" hidden>Sklep nie działa, aktualizacje wiszą, drukarka się zacięła? Jest na to przycisk. Obok lista mitów, które szkodzą bardziej, niż pomagają.</p>
       <p class="drobne">Zrzuty pokazują przykładowe dane.</p>
     </div>
-  </div>
-</section>
-
-<section class="pomiary" id="pomiary">
-  <div class="szer">
-    <div class="naglowek">
-      <h2>Zmierzyłem 9 opcji. Klatki dała jedna.</h2>
-      <p>I to na jednym laptopie. U Ciebie może wyjść więcej, mniej albo nic, dlatego pomiar jest w programie. Robi pięć prób, a gdy różnica mieści się w przypadku, mówi, że jej nie ma.</p>
-    </div>
-    <table>
-      <thead><tr><th scope="col">Co sprawdziłem</th><th scope="col">Przed</th><th scope="col">Po</th><th scope="col">Wynik</th></tr></thead>
-      <tbody>
-        <tr class="tak"><th scope="row">Karta i sieciówka z dala od rdzenia 0 <small>średnia liczba klatek</small></th><td data-l="Przed">261,5 FPS</td><td data-l="Po">279 FPS</td><td data-l="Wynik">+6,7%</td></tr>
-        <tr><th scope="row">Pakiety od razu do gry <small>najgorszy 1% pingu do routera</small></th><td data-l="Przed">1,94 ms</td><td data-l="Po">1,37 ms</td><td data-l="Wynik">−0,57 ms, klatki bez zmian</td></tr>
-        <tr><th scope="row">Cztery drobiazgi razem <small>mysz na własnym rdzeniu, dodatki sieci, licznik danych, nagrywanie zdarzeń</small></th><td data-l="Przed">279 FPS</td><td data-l="Po">281,2 FPS</td><td data-l="Wynik">w granicach szumu</td></tr>
-        <tr><th scope="row">Telemetria, diagnostyka, indeksowanie <small>praca w tle podczas gry</small></th><td data-l="W tle" colspan="2">ok. 1% procesora</td><td data-l="Wynik">klatki bez zmian</td></tr>
-      </tbody>
-    </table>
-    <p class="drobne">Pozostałe 47 opcji to zalecenia producentów, pomiary innych, wygoda i prywatność. Program mówi, która jest która.</p>
   </div>
 </section>
 

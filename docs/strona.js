@@ -1,14 +1,14 @@
 'use strict';
 const $ = s => document.querySelector(s), NS = 'http://www.w3.org/2000/svg';
 const DZIALY = ['Gra i obraz', 'Opóźnienia', 'Sieć', 'Zasilanie', 'Karta graficzna', 'Porządki', 'Windows', 'Na własne ryzyko'];
-const DOWODY = ['pomiar własny', 'zmierzone przez innych', 'zalecenie producenta', 'bez pomiaru FPS'], DL = [1, .78, .58, .3];
+const DL = [1, .78, .58, .3];
 
 // ---------- korona: jeden promien = jedna optymalizacja, przerwy miedzy dzialami ----------
 const PRZERWA = .9, KROK = 360 / (OPCJE.length + DZIALY.length * PRZERWA);
 const katy = OPCJE.map((o, i) => (i + .5 + (o[2] + .5) * PRZERWA) * KROK);
 function el(n, a, ojciec) { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); ojciec.append(e); return e; }
-function promien(svg, kat, dowod, i) {
-  const k = 184 + 110 * DL[dowod], p = el('path', { d: `M-4.6-184H4.6L5.4-${k - 5}Q0-${k + 1}-5.4-${k - 5}Z`, class: 'pr m' + dowod }, svg);
+function promien(svg, kat, m, i) {
+  const k = 184 + 110 * DL[m], p = el('path', { d: `M-4.6-184H4.6L5.4-${k - 5}Q0-${k + 1}-5.4-${k - 5}Z`, class: 'pr m' + m }, svg);
   p.style.transformOrigin = '0 0'; p.style.setProperty('--k', kat + 'deg'); p.style.setProperty('--i', i);
   return p;
 }
@@ -19,8 +19,8 @@ korona.classList.add('zaplon'); setTimeout(() => korona.classList.remove('zaplon
 let wyb = -1;
 function pokaz(i) {
   i = (i + OPCJE.length) % OPCJE.length; if (i === wyb) return; if (wyb >= 0) pr[wyb].classList.remove('on'); wyb = i; pr[i].classList.add('on');
-  const [n, o, d, m] = OPCJE[i]; $('#kdzial').textContent = DZIALY[d]; $('#knazwa').textContent = n; const k = $('#kdowod'); k.textContent = DOWODY[m]; k.className = 'm' + m; $('#kopis').textContent = o;
-  korona.setAttribute('aria-valuenow', i + 1); korona.setAttribute('aria-valuetext', `${n}. ${DOWODY[m]}. ${o}`);
+  const [n, o, d] = OPCJE[i]; $('#kdzial').textContent = DZIALY[d]; $('#knazwa').textContent = n; $('#kopis').textContent = o;
+  korona.setAttribute('aria-valuenow', i + 1); korona.setAttribute('aria-valuetext', `${n}. ${o}`);
 }
 function zWskaznika(e) {
   const b = korona.getBoundingClientRect(), x = e.clientX - b.left - b.width / 2, y = e.clientY - b.top - b.height / 2, r = Math.hypot(x, y) / b.width * 600; if (r < 150 || r > 305) return;

@@ -1,4 +1,4 @@
-// nazwa, opis, dzial, dowod (0 pomiar wlasny, 1 pomiar innych, 2 producent, 3 brak pomiaru); z Katalog.cs
+// nazwa, opis, dzial, dlugosc promienia (0 najdluzszy, 3 najkrotszy; tylko wyglad); z Katalog.cs
 const OPCJE = [
   ["Nagrywanie w tle wyłączone", "Windows umie cały czas nagrywać ostatnie minuty gry. To zajmuje koder karty i dysk, nawet jeśli nigdy tych nagrań nie oglądasz.", 0, 3],
   ["Tryb gry włączony", "W czasie gry Windows Update nie instaluje sterowników i nie prosi o restart, a gra dostaje pierwszeństwo.", 0, 2],
