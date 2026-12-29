@@ -2,6 +2,15 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.24.0
+
+- **Diagnoza.** Mówisz, co się dzieje: gry przycinają, coś się wywala, był niebieski ekran, Windows wolno startuje albo laguje internet. Program łączy ślady z dzienników Windowsa, awarii, dysków i sterowników i pokazuje, od czego zacząć. Przy każdej przyczynie są dowody i napis „Pewne”, „Prawdopodobne” albo „Poszlaka”. Niczego sam nie zmienia i nie wysyła wyniku autorowi.
+- Widać, od kiedy są awarie i co zmieniło się na komputerze tuż przed pierwszą: sterownik, aktualizacja, program albo opcja Sunshine.
+- Program mówi, ile trwa start Windowsa i co go wydłuża. Gdy Windows tego nie mierzy, dowiesz się dlaczego.
+- Czego nie dało się sprawdzić, jest na osobnej liście, a nie jako „wszystko dobrze”.
+- **Tryb awaryjny** w Narzędziach. Działa na jeden raz, a zwykły restart z niego wychodzi. Gdy inny program ustawił go na stałe, Sunshine to wykryje i pomoże wrócić.
+- **Windows Update bez sterowników.** Łatki przychodzą dalej, ale Windows nie podmienia przy nich sterownika karty. Nie działa w Windows Home.
+
 ## 0.23.2
 
 - Czyszczenie nie zaznacza już samo zrzutów po awariach. Bez nich nie da się ustalić, który sterownik zawinił.

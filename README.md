@@ -54,6 +54,8 @@ Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarci
 
 ![Narzędzia](screeny/narzedzia.png)
 
+**Diagnoza.** Gry przycinają, coś się wywala, Windows wolno startuje? Mówisz, co się dzieje, a program przegląda dzienniki Windowsa, awarie, dyski i sterowniki i pokazuje, od czego zacząć. Przy każdej przyczynie zobaczysz dowody i to, na ile jest pewna.
+
 **Sprzęt.** Poradnik po BIOS-ie, XMP i undervoltingu, do tego test stabilności po podkręcaniu. W samym BIOS-ie program niczego nie zmienia, to robisz Ty.
 
 ![Testy sprzętu](screeny/testy.png)
