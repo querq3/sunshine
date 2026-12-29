@@ -2,6 +2,22 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.24.1
+
+- **Mniej czytania.** Przewodnik i lista optymalizacji pokazują nazwę i to, co tracisz. Reszta otwiera się po kliknięciu.
+- **„Zakończ zadanie” na pasku zadań.** Zawieszoną grę zamkniesz prawym przyciskiem na jej ikonie. Windows 11 od wersji 23H2, strona Wygoda i prywatność.
+- **Ostrzejsze porady.** Program wprost odradza dodatkowe antywirusy, Edge obok innej przeglądarki i zbędne aplikacje Windowsa. Plan sam usunie te ostatnie, chyba że odznaczysz. Przywrócisz je z Dziennika, ale bez ich ustawień.
+- **Mniej usług w tle.** Mapy, śledzenie skrótów i asystent zgodności nie startują same, a bez drukarki wyłącza się też usługa druku.
+- **Lepszy profil NVIDII.** Plan włącza niskie opóźnienie Ultra we wszystkich wykrytych grach, pełny zegar na komputerach stacjonarnych i shadery bez limitu miejsca.
+- Gdy pomiar pokaże, że karta czeka na procesor, program powie, co podnieść w grze, a co obniżyć.
+- Przy Avaście i AVG program pokazuje, jak dodać go do wyjątków i gdzie zgłosić pomyłkę.
+- Porady w przewodniku znikają, gdy zrobisz to, o co proszą. Wcześniej na przykład po udanym próbnym punkcie przywracania ostrzeżenie zostawało.
+- Aktualizator Edge ma w autostarcie ocenę „Możesz wyłączyć”.
+- Ograniczenie telemetrii wchodzi też tam, gdzie Windows miał zadanie z wyłączonym wyzwalaczem. Program brał je za wyłączone, zostawiał włączone i wycofywał całą opcję.
+- Rozpoznaje SmoothWizarda, bo dwa optymalizatory naraz potrafią cofać sobie zmiany.
+- Przy starym BIOS-ie przypomina o kluczu BitLockera i o tym, że do starszej wersji nie zawsze da się wrócić.
+- Przewodnik mierzy komputer krócej: trzy próby zamiast pięciu, czyli niecała minuta przed zmianami i niecała po nich. Małe różnice trudniej wtedy wykryć, więc na stronie Pomiary zostaje pięć prób.
+
 ## 0.24.0
 
 - **Diagnoza.** Mówisz, co się dzieje: gry przycinają, coś się wywala, był niebieski ekran, Windows wolno startuje albo laguje internet. Program łączy ślady z dzienników Windowsa, awarii, dysków i sterowników i pokazuje, od czego zacząć. Przy każdej przyczynie są dowody i napis „Pewne”, „Prawdopodobne” albo „Poszlaka”. Niczego sam nie zmienia i nie wysyła wyniku autorowi.

@@ -24,7 +24,7 @@ Otwierasz program, a on sprawdza sprzęt i układa plan. Inny dla laptopa, inny 
 
 Odznaczasz, czego nie chcesz, i klikasz „Zrób to za mnie”.
 
-Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Każdy pomiar trwa około półtorej minuty. Jeżeli różnicy nie ma, to też Ci powie.
+Sunshine robi punkt przywracania i pomiar, a potem wprowadza zmiany. Po restarcie otwiera się jeszcze raz, mierzy ponownie i pokazuje różnicę. Każdy pomiar trwa niecałą minutę. Jeżeli różnicy nie ma, to też Ci powie.
 
 ![Plan zmian](screeny/plan.png)
 
@@ -83,6 +83,8 @@ Nie, ale pytanie jest rozsądne. Sunshine prosi o uprawnienia administratora, zm
 - **Drugie zdanie.** Możesz wrzucić plik na [VirusTotal](https://www.virustotal.com/gui/home/upload), gdzie sprawdzi go kilkadziesiąt antywirusów.
 - **Ten sam plik.** Przy każdym wydaniu GitHub pokazuje sumę SHA-256. W PowerShellu porównasz ją poleceniem `Get-FileHash .\Sunshine.exe`.
 - **Aktualizacje.** Od wersji 0.20.2 program przyjmuje tylko nowe wersje podpisane moim kluczem.
+
+- **Avast i AVG.** Potrafią zablokować Sunshine. Jeśli masz plik z tej strony i mu ufasz, dodaj do wyjątków tylko jego: Menu, Ustawienia, Ogólne, Wyjątki. Pomyłkę [zgłosisz tutaj](https://www.avast.com/submit-a-sample).
 
 Jeśli antywirus coś zgłosi, nie wyłączaj go. [Daj mi znać](https://github.com/querq3/sunshine/issues/new?template=antywirus.yml), co dokładnie napisał.
 
