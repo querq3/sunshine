@@ -2,6 +2,11 @@
 
 Najnowsze na górze. Pliki do pobrania są w [wydaniach](https://github.com/querq3/sunshine/releases).
 
+## 0.24.2
+
+- **O nowej wersji mówi okno na środku ekranu**, raz na uruchomienie i nigdy w trakcie pomiaru ani zmian. Zaktualizujesz jednym kliknięciem.
+- Gdy zmiana albo punkt przywracania się nie uda, a działa inny antywirus niż Defender, od razu widać, jak dodać Sunshine do wyjątków.
+
 ## 0.24.1
 
 - **Mniej czytania.** Przewodnik i lista optymalizacji pokazują nazwę i to, co tracisz. Reszta otwiera się po kliknięciu.
